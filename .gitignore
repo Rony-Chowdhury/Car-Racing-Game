@@ -1,0 +1,6 @@
+*.class
+*.dat
+*.log
+*.tmp
+.idea/
+.vscode/
